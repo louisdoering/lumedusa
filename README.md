@@ -1,4 +1,6 @@
-# Jellyfish
+# Lumedusa
+
+The glowing jellyfish: *lume* is light, *medusa* is jellyfish.
 
 Local AI for your own computer: chat, files, agents and big tasks. Free. Chats with local models stay on your computer.
 
@@ -6,15 +8,19 @@ Local AI for your own computer: chat, files, agents and big tasks. Free. Chats w
 
 ## Download
 
-Get the newest version under **[Releases](https://github.com/louisdoering/jellyfish-app/releases)**.
+Get the newest version under **[Releases](https://github.com/louisdoering/lumedusa/releases)**.
 
 This is an early version. The packages are not signed yet, so your system warns you at the first start:
 
 - **Mac:** open the app once, close the warning, then go to System Settings, Privacy & Security and click “Open Anyway”.
 - **Windows:** click “More info”, then “Run anyway”.
-- **Ubuntu:** `sudo apt install ./jellyfish_0.1_amd64.deb`
+- **Ubuntu:** `sudo apt install ./lumedusa_0.2_amd64.deb`
 
 The models are downloaded in the app. A small one needs about 1 GB, bigger ones 3 to 20 GB.
+
+## New versions
+
+The app tells you when there is a newer one. For that it asks GitHub once a day, and nothing about you goes along. You can switch it off in Settings, General. Install the new version over the old one, your chats and models stay.
 
 ## Something not working?
 
