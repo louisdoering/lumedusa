@@ -1,0 +1,21 @@
+name: Something is not working
+description: Tell us what happened. The app fills in most of it.
+labels: [problem]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do, and what happened instead?
+      description: Please leave out private things. Everybody can read this.
+    validations: {required: true}
+  - type: textarea
+    id: details
+    attributes:
+      label: Your computer
+      description: "The app fills this in: Settings, General, Report a problem. Otherwise write your system, your chip, your memory and the model."
+    validations: {required: true}
+  - type: textarea
+    id: more
+    attributes:
+      label: Screenshots
+      description: Drop them here if they help.
